@@ -1,0 +1,26 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python / Temp files
+__pycache__/
+*.log
+*.pyc
+*.pyo
+
+# Environments
+env/
+venv/
+
+# Data backups / Large files
+*.zip
+*.gz
+*.bak
+*.sqlite
+*.parquet
+
+# VS Code settings (optional)
+.vscode/
+
+# If you don’t want to upload your data folder:
+# data/
